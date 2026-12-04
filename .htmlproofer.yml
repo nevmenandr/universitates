@@ -1,4 +1,4 @@
 ignore_urls:
-  - /tag/
+  - !ruby/regexp /\/tag\//
 ignore_files:
   - "lda-vis.html"
