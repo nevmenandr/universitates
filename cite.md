@@ -19,7 +19,7 @@ layout: default
 
 Полина Колозариди
 
-![](https://live.staticflickr.com/65535/53772844694_8d7b61979d_b.jpg)
+![Цитаты](https://live.staticflickr.com/65535/53772844694_8d7b61979d_b.jpg)
 
 
 

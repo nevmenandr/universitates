@@ -56,4 +56,4 @@
 
 Жан Жаннон (ок. 1580—1658)
 
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsy2S9cv8WMdguvW_aHKkRtiF1qzi71SnMgbzbOgh7jXviQDUeIRVqf0TieNkEw70871LognlhWyk9WklZ0nYiKh_TKgLdbA1gGo9JB5JFKyz5Dmr8lciR0PiftL1p0v1KpMLK/s400/1+Spec+1845+-+det+2.jpg)
+![Лига Айвы](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsy2S9cv8WMdguvW_aHKkRtiF1qzi71SnMgbzbOgh7jXviQDUeIRVqf0TieNkEw70871LognlhWyk9WklZ0nYiKh_TKgLdbA1gGo9JB5JFKyz5Dmr8lciR0PiftL1p0v1KpMLK/s400/1+Spec+1845+-+det+2.jpg)
