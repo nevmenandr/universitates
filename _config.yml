@@ -6,3 +6,5 @@ google_analytics:
 theme: jekyll-theme-merlot
 plugins:
   - jekyll-sitemap
+exclude:
+  - lda.html
