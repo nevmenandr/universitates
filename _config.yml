@@ -8,3 +8,5 @@ plugins:
   - jekyll-sitemap
 exclude:
   - lda.html
+  - vendor/
+  
