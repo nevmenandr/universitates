@@ -108,7 +108,7 @@ image: "/logo.png"
 *   [podcast.ru](https://podcast.ru/1728738207/e)
 *   [Castbox](https://castbox.fm/channel/id6015626)
 
-  [![](./AvailableonYouTube-black-1xPNG.png)](https://www.youtube.com/@universitates-podcast/)
+  [![YouTube](./AvailableonYouTube-black-1xPNG.png)](https://www.youtube.com/@universitates-podcast/)
 
 ## Тексты про университет
 
@@ -127,7 +127,7 @@ image: "/logo.png"
 
 * * *
 
-![](./logo.png)
+![Лига Айвы](./logo.png)
 
 {% include podcast-jsonld.html %}
 

@@ -27,4 +27,4 @@ layout: default
 
 [На главную](./)
 
-![](./logo.png)
+![Лига Айвы](./logo.png)

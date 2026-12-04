@@ -37,4 +37,4 @@ LDA (Latent Dirichlet Allocation) — метод тематического мо
 
 ## Воспроизводимость
 
-Код анализа открыт: [`lda-u.py`](https://github.com/nevmenandr/universitates/blob/main/script/lda-u.py). Модель обучается на файлах `ep-*.md` из этого же репозитория.
+Код анализа открыт: [`lda-u.py`](https://github.com/nevmenandr/universitates/blob/master/script/lda-u.py). Модель обучается на файлах `ep-*.md` из этого же репозитория.
