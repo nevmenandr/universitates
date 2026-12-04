@@ -1,0 +1,4 @@
+ignore_urls:
+  - /tag/
+ignore_files:
+  - "lda-vis.html"
