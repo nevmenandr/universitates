@@ -4,10 +4,13 @@ layout: default
 <div class="post">
 <h1>Tag: {{ page.tag }}</h1>
 <ul>
-{% for post in site.tags[page.tag] %}
-  <li><a href="{{ post.url }}">{{ post.title }}</a> ({{ post.date | date_to_string }})<br>
-    {{ post.description }}
-  </li>
+{% for p in site.pages %}
+  {% if p.tags contains page.tag %}
+    <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>
+      {% if p.date %}({{ p.date | date_to_string }}){% endif %}<br>
+      {{ p.description }}
+    </li>
+  {% endif %}
 {% endfor %}
 </ul>
 </div>
