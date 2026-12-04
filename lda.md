@@ -6,14 +6,12 @@ permalink: /lda/
 ---
 
 <style>
-  /* Расширяем центральную колонку только на странице LDA */
-  #main_content,
-  .wrapper,
-  .inner {
-    max-width: 100% !important;
-    width: 100% !important;
-    padding-left: 1rem;
-    padding-right: 1rem;
+  #main_content {
+    max-width: 1200px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
   }
 </style>
 
