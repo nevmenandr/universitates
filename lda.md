@@ -6,13 +6,8 @@ permalink: /lda/
 ---
 
 <style>
-  div[id^="ldavis_el"] {
-    max-width: 100%;
-    overflow-x: auto;
-  }
-  div[id^="ldavis_el"] svg {
-    max-width: 100%;
-    height: auto;
+  #main_content {
+    max-width: 1400px;
   }
 </style>
 
