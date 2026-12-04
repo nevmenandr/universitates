@@ -6,8 +6,10 @@ permalink: /lda/
 ---
 
 <style>
-  #main_content {
+  section#main_content {
+    width: auto;
     max-width: 1400px;
+    margin: 0 auto;
   }
 </style>
 
