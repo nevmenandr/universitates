@@ -102,7 +102,7 @@ lda_model = LdaModel(
 
 # ---------- Сохранение ----------
 vis = pyLDAvis.gensim_models.prepare(lda_model, corpus, id2word)
-pyLDAvis.save_html(vis, str(OUT_VIS))   # чистый вывод для iframe
+pyLDAvis.save_html(vis, str(OUT_VIS))   # без local=True   # чистый вывод для iframe
 
 # Обёртка для просмотра (как в старом скрипте)
 with open(OUT_VIS, encoding="utf-8") as f:
@@ -130,7 +130,24 @@ foot = '''
 html = html.replace("<link ", head1)
 html = html.replace(".css\">", head2)
 html += foot
-with open(OUT_HTML, "w", encoding="utf-8") as f:
+
+with open(OUT_VIS, "r", encoding="utf-8") as f:
+    html = f.read()
+
+replacements = {
+    "https://cdn.jsdelivr.net/gh/bmabey/pyLDAvis@3.4.0/pyLDAvis/js/ldavis.v1.0.0.css":
+        "/assets/css/ldavis.v1.0.0.css",
+    "https://cdn.jsdelivr.net/gh/bmabey/pyLDAvis@3.4.0/pyLDAvis/js/ldavis.v1.0.0.js":
+        "/assets/js/ldavis.v1.0.0.js",
+    "https://d3js.org/d3.v5.js": "/assets/js/d3.min.js",
+    "https://d3js.org/d3.v5.min.js": "/assets/js/d3.min.js",
+    "https://cdn.jsdelivr.net/npm/d3@5/dist/d3.min.js": "/assets/js/d3.min.js",
+    "https://cdn.jsdelivr.net/npm/d3@5.16.0/dist/d3.min.js": "/assets/js/d3.min.js",
+}
+
+for old, new in replacements.items():
+    html = html.replace(old, new)
+with open(OUT_VIS, "w", encoding="utf-8") as f:
     f.write(html)
 
 print(f"✅ Готово: {OUT_HTML} и {OUT_VIS}")
